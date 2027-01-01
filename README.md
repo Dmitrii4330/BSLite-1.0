@@ -17,6 +17,26 @@
 
 Среда поддерживает стандартные библиотеки .NET (`System`, `System.Windows.Forms`, `System.Collections.Generic`), а также прямой вызов нативных функций Windows API через `DllImport` (`user32.dll`, `kernel32.dll`):
 
+```vbnet
+Imports System
+Imports System.Text
+Imports System.Collections.Generic
+Imports System.Runtime.InteropServices
+Imports System.Windows.Forms
+
+Module AsNewWinApi
+    <DllImport("kernel32.dll")>
+    Public Function Beep(ByVal freq As Integer, ByVal duration As Integer) As Boolean
+    End Function
+
+    Sub Main()
+        Dim sb As New StringBuilder("Всё создано через As New!")
+        Beep(523, 150)
+        MessageBox.Show(sb.ToString(), "Работает без правки IDE!")
+    End Sub
+End Module
+```
+
 ## Скриншоты
 
 ### Основное окно и компиляция
@@ -39,26 +59,6 @@
 
 ### Общий вид интерфейса
 ![Рабочая область редактора](screenshots/07.jpg)
-
-```vbnet
-Imports System
-Imports System.Text
-Imports System.Collections.Generic
-Imports System.Runtime.InteropServices
-Imports System.Windows.Forms
-
-Module AsNewWinApi
-    <DllImport("kernel32.dll")>
-    Public Function Beep(ByVal freq As Integer, ByVal duration As Integer) As Boolean
-    End Function
-
-    Sub Main()
-        Dim sb As New StringBuilder("Всё создано через As New!")
-        Beep(523, 150)
-        MessageBox.Show(sb.ToString(), "Работает без правки IDE!")
-    End Sub
-End Module
-```
 
 ## Быстрый старт
 
