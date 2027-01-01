@@ -17,6 +17,8 @@
 
 Среда поддерживает стандартные библиотеки .NET (`System`, `System.Windows.Forms`, `System.Collections.Generic`), а также прямой вызов нативных функций Windows API через `DllImport` (`user32.dll`, `kernel32.dll`):
 
+
+
 ```vbnet
 Imports System
 Imports System.Text
