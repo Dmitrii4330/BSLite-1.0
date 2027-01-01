@@ -17,7 +17,25 @@
 
 Среда поддерживает стандартные библиотеки .NET (`System`, `System.Windows.Forms`, `System.Collections.Generic`), а также прямой вызов нативных функций Windows API через `DllImport` (`user32.dll`, `kernel32.dll`):
 
+## Скриншоты
 
+### Основное окно и компиляция
+![Основное окно и вывод сборки](screenshots/01.png)
+
+### Боковое меню
+![Меню работы с файлами и настройками](screenshots/02.png)
+
+### Список ошибок
+![Панель списка ошибок](screenshots/03.png)
+
+### Отладка (Win32 / CLR)
+![Мониторинг потоков и процессов](screenshots/04.png)
+
+### Подсказки по типам (IntelliSense)
+![Всплывающие подсказки по символам и типам](screenshots/05.png)
+
+### Общий вид интерфейса
+![Рабочая область редактора](screenshots/06.png)
 
 ```vbnet
 Imports System
